@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- seev.031.001.09 - Tesla Inc 3-for-1 Stock Split (August 25, 2022) -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:seev.031.001.09">
+  <CrprtActnNtfctn>
+    <MsgId>SEEV031-TSLA-SPLIT-2022-001</MsgId>
+    <CrprtActnGnlInf>
+      <CrprtActnEvtId>TSLA-SPLIT-20220825</CrprtActnEvtId>
+      <EvtTp>
+        <Cd>SPLF</Cd>
+      </EvtTp>
+      <MndtryVlntryEvtTp>
+        <Cd>MAND</Cd>
+      </MndtryVlntryEvtTp>
+    </CrprtActnGnlInf>
+    <UndrlygScty>
+      <FinInstrmId>
+        <ISIN>US88160R1014</ISIN>
+        <TckrSymb>TSLA</TckrSymb>
+        <Nm>Tesla Inc</Nm>
+      </FinInstrmId>
+    </UndrlygScty>
+    <CrprtActnDts>
+      <AnncmntDt>
+        <Dt>2022-06-10</Dt>
+      </AnncmntDt>
+      <XDvddDt>
+        <Dt>2022-08-17</Dt>
+      </XDvddDt>
+      <RcrdDt>
+        <Dt>2022-08-17</Dt>
+      </RcrdDt>
+      <EfctvDt>
+        <Dt>2022-08-25</Dt>
+      </EfctvDt>
+    </CrprtActnDts>
+    <CrprtActnPric>
+      <NewDnmtn>3</NewDnmtn>
+      <PrvsDnmtn>1</PrvsDnmtn>
+    </CrprtActnPric>
+  </CrprtActnNtfctn>
+</Document>

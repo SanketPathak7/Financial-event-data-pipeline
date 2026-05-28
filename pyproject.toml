@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financial-event-pipeline"
+version = "0.1.0"
+description = "Multi-source financial event (corporate actions) data pipeline"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+
+dependencies = [
+    "pydantic>=2.5",
+    "lxml>=4.9",
+]
+
+[project.optional-dependencies]
+llm = [
+    "openai>=1.12",
+    "anthropic>=0.20",
+]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.1",
+]
+all = [
+    "financial-event-pipeline[llm,dev]",
+]
+
+[project.scripts]
+run-pipeline = "src.pipeline:run"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+select = ["E", "F", "I", "UP"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

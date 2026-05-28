@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- seev.031.001.09 - Alphabet (Google) 20-for-1 Stock Split (July 18, 2022)
+     INTENTIONAL MESSINESS: unrecognised event type code "GSPL" -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:seev.031.001.09">
+  <CrprtActnNtfctn>
+    <MsgId>SEEV031-GOOGL-SPLIT-2022-BAD</MsgId>
+    <CrprtActnGnlInf>
+      <CrprtActnEvtId>GOOGL-SPLIT-20220718</CrprtActnEvtId>
+      <EvtTp>
+        <!-- GSPL is not a standard CAEV code — should trigger UNKNOWN mapping -->
+        <Cd>GSPL</Cd>
+      </EvtTp>
+    </CrprtActnGnlInf>
+    <UndrlygScty>
+      <FinInstrmId>
+        <ISIN>US02079K3059</ISIN>
+        <TckrSymb>GOOGL</TckrSymb>
+        <Nm>Alphabet Inc Class A</Nm>
+      </FinInstrmId>
+    </UndrlygScty>
+    <CrprtActnDts>
+      <AnncmntDt>
+        <Dt>2022-02-01</Dt>
+      </AnncmntDt>
+      <XDvddDt>
+        <Dt>2022-07-01</Dt>
+      </XDvddDt>
+      <RcrdDt>
+        <Dt>2022-07-01</Dt>
+      </RcrdDt>
+      <EfctvDt>
+        <Dt>2022-07-18</Dt>
+      </EfctvDt>
+    </CrprtActnDts>
+    <CrprtActnPric>
+      <NewDnmtn>20</NewDnmtn>
+      <PrvsDnmtn>1</PrvsDnmtn>
+    </CrprtActnPric>
+  </CrprtActnNtfctn>
+</Document>

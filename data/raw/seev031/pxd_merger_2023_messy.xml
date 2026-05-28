@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- seev.031.001.09 - Exxon Mobil / Pioneer Natural Resources Merger (October 2023)
+     INTENTIONAL MESSINESS: missing ISIN — only CUSIP available via other tag -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:seev.031.001.09">
+  <CrprtActnNtfctn>
+    <MsgId>SEEV031-PXD-MRGR-2023-001</MsgId>
+    <CrprtActnGnlInf>
+      <CrprtActnEvtId>PXD-MRGR-20231204</CrprtActnEvtId>
+      <EvtTp>
+        <Cd>MRGR</Cd>
+      </EvtTp>
+      <MndtryVlntryEvtTp>
+        <Cd>MAND</Cd>
+      </MndtryVlntryEvtTp>
+    </CrprtActnGnlInf>
+    <UndrlygScty>
+      <FinInstrmId>
+        <!-- No ISIN in this message — CUSIP only -->
+        <OthrId>
+          <Id>723787107</Id>
+          <IdTp>CUSIP</IdTp>
+        </OthrId>
+        <TckrSymb>PXD</TckrSymb>
+        <Nm>Pioneer Natural Resources Company</Nm>
+      </FinInstrmId>
+    </UndrlygScty>
+    <CrprtActnDts>
+      <AnncmntDt>
+        <Dt>2023-10-11</Dt>
+      </AnncmntDt>
+      <EfctvDt>
+        <Dt>2023-10-03</Dt>
+      </EfctvDt>
+    </CrprtActnDts>
+  </CrprtActnNtfctn>
+</Document>

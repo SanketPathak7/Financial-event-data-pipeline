@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- seev.031.001.09 - Microsoft Quarterly Cash Dividend Q1 FY2024 ($0.75/share) -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:seev.031.001.09">
+  <CrprtActnNtfctn>
+    <MsgId>SEEV031-MSFT-DVCA-2023Q4-001</MsgId>
+    <CrprtActnGnlInf>
+      <CrprtActnEvtId>MSFT-DVCA-20231115</CrprtActnEvtId>
+      <EvtTp>
+        <Cd>DVCA</Cd>
+      </EvtTp>
+      <MndtryVlntryEvtTp>
+        <Cd>MAND</Cd>
+      </MndtryVlntryEvtTp>
+    </CrprtActnGnlInf>
+    <UndrlygScty>
+      <FinInstrmId>
+        <ISIN>US5949181045</ISIN>
+        <TckrSymb>MSFT</TckrSymb>
+        <Nm>Microsoft Corporation</Nm>
+      </FinInstrmId>
+    </UndrlygScty>
+    <CrprtActnDts>
+      <AnncmntDt>
+        <Dt>2023-09-20</Dt>
+      </AnncmntDt>
+      <XDvddDt>
+        <Dt>2023-11-15</Dt>
+      </XDvddDt>
+      <RcrdDt>
+        <Dt>2023-11-16</Dt>
+      </RcrdDt>
+      <PmtDt>
+        <Dt>2023-12-14</Dt>
+      </PmtDt>
+    </CrprtActnDts>
+    <CrprtActnPric>
+      <GrssCshAmtPerShr>
+        <Amt Ccy="USD">0.75</Amt>
+      </GrssCshAmtPerShr>
+    </CrprtActnPric>
+  </CrprtActnNtfctn>
+</Document>

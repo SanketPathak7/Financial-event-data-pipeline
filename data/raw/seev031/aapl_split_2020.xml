@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- seev.031.001.09 - Apple Inc 4-for-1 Stock Split (August 28, 2020) -->
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:seev.031.001.09">
+  <CrprtActnNtfctn>
+    <MsgId>SEEV031-AAPL-SPLIT-2020-001</MsgId>
+    <CrprtActnGnlInf>
+      <CrprtActnEvtId>AAPL-SPLIT-20200828</CrprtActnEvtId>
+      <CrprtActnEvtPrcgTp>
+        <Cd>DISN</Cd>
+      </CrprtActnEvtPrcgTp>
+      <EvtTp>
+        <Cd>SPLF</Cd>
+      </EvtTp>
+      <MndtryVlntryEvtTp>
+        <Cd>MAND</Cd>
+      </MndtryVlntryEvtTp>
+    </CrprtActnGnlInf>
+    <UndrlygScty>
+      <FinInstrmId>
+        <ISIN>US0378331005</ISIN>
+        <TckrSymb>AAPL</TckrSymb>
+        <Nm>Apple Inc</Nm>
+      </FinInstrmId>
+    </UndrlygScty>
+    <CrprtActnDts>
+      <AnncmntDt>
+        <Dt>2020-07-30</Dt>
+      </AnncmntDt>
+      <XDvddDt>
+        <Dt>2020-08-24</Dt>
+      </XDvddDt>
+      <RcrdDt>
+        <Dt>2020-08-24</Dt>
+      </RcrdDt>
+      <EfctvDt>
+        <Dt>2020-08-28</Dt>
+      </EfctvDt>
+    </CrprtActnDts>
+    <CrprtActnPric>
+      <NewDnmtn>4</NewDnmtn>
+      <PrvsDnmtn>1</PrvsDnmtn>
+    </CrprtActnPric>
+  </CrprtActnNtfctn>
+</Document>
